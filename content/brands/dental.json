@@ -1,0 +1,168 @@
+{
+  "slug": "dental",
+  "name": "Brightside Family Dental",
+  "logoText": "Brightside",
+  "logoSub": "Family Dental",
+  "tagline": "Gentle, modern dentistry for the whole family in Round Rock and north Austin.",
+  "industry": "Dental clinic",
+  "schemaType": "Dentist",
+  "theme": { "brand": "#0B6E78", "brandDark": "#064B52", "accent": "#FF8F6B", "accentInk": "#2A0F06", "ink": "#12282B", "tint": "#EAF7F7", "headingFont": "dmsans" },
+  "phone": "(512) 555-0118",
+  "email": "hello@brightsidedental.example",
+  "licenseLine": "Texas dental practice, sample license #D-000000.",
+  "address": { "street": "410 Heritage Center Circle", "city": "Round Rock", "region": "TX", "postal": "78664", "lat": 30.5083, "lng": -97.6789 },
+  "hours": [
+    { "days": "Mon to Thu", "hours": "8:00 am to 5:00 pm" },
+    { "days": "Friday", "hours": "8:00 am to 1:00 pm" },
+    { "days": "Saturday", "hours": "By appointment" }
+  ],
+  "openingHours": [
+    { "days": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:00", "closes": "17:00" },
+    { "days": ["Friday"], "opens": "08:00", "closes": "13:00" }
+  ],
+  "hero": {
+    "eyebrow": "Now welcoming new patients",
+    "headline": "A dentist visit you will not dread.",
+    "sub": "Gentle care, clear pricing and appointments that start on time. Book a first visit with a cleaning, exam and x-rays in one hour.",
+    "image": "/img/dental-hero.jpg",
+    "imageAlt": "Bright, modern treatment room at Brightside Family Dental",
+    "badges": ["New patient special", "Most insurance accepted", "Saturday visits by request"]
+  },
+  "stats": [
+    { "value": "12,000+", "label": "patients cared for" },
+    { "value": "4.9", "label": "average rating from 820 reviews" },
+    { "value": "Same week", "label": "new patient appointments" },
+    { "value": "0", "label": "surprise bills, with written estimates" }
+  ],
+  "services": [
+    {
+      "slug": "cleanings-exams", "title": "Cleanings and Exams", "icon": "sparkles", "image": "/img/dental-cleaning.jpg",
+      "imageAlt": "Hygienist gently cleaning a patient's teeth",
+      "short": "Preventive visits that catch small problems early, so they never become big, expensive ones.",
+      "description": [
+        "Regular cleanings and exams are the easiest way to keep your teeth for life. Your hygienist removes plaque and tartar, and your dentist checks for cavities, gum disease and oral cancer.",
+        "We explain what we see on a screen as we go, so you always understand your own mouth."
+      ],
+      "benefits": ["Digital x-rays with low radiation", "Gentle, unhurried hygienists", "Oral cancer screening included", "Insurance filed for you"],
+      "process": [
+        { "title": "Welcome", "text": "Quick check-in with forms you can complete online beforehand." },
+        { "title": "Cleaning and x-rays", "text": "A thorough, comfortable cleaning and any needed images." },
+        { "title": "Exam and plan", "text": "Your dentist reviews findings and a clear, priced plan." }
+      ],
+      "priceNote": "New patient exam, x-rays and cleaning $149 without insurance.",
+      "faqs": [
+        { "q": "How often should I have a cleaning?", "a": "Most adults do well with a cleaning and exam every six months. If you have gum disease we may suggest every three to four months." },
+        { "q": "Do cleanings hurt?", "a": "They should not. Tell us if anything is uncomfortable and we will adjust, or numb the area." }
+      ]
+    },
+    {
+      "slug": "teeth-whitening", "title": "Teeth Whitening", "icon": "smile", "image": "/img/dental-whitening.jpg",
+      "imageAlt": "Smiling woman with bright white teeth",
+      "short": "Professional whitening for a visibly brighter smile, in one visit or with custom trays at home.",
+      "description": [
+        "Over-the-counter strips can only do so much. Professional whitening uses stronger, dentist-supervised gel and protects your gums, so results are brighter and last longer.",
+        "Choose in-office whitening for one-hour results, or take-home trays you can use on your own schedule."
+      ],
+      "benefits": ["Up to 8 shades brighter", "Gum protection for comfort", "In-office or take-home options", "Touch-up kits available"],
+      "process": [
+        { "title": "Shade check", "text": "We measure your starting shade and talk through the goal." },
+        { "title": "Whitening", "text": "One hour in the chair or custom trays for home." },
+        { "title": "Aftercare", "text": "Simple tips and a touch-up plan to keep results." }
+      ],
+      "priceNote": "In-office whitening $349. Take-home trays $199.",
+      "faqs": [
+        { "q": "Will whitening make my teeth sensitive?", "a": "Some people notice temporary sensitivity. We use desensitizing gel and tailor the strength to your teeth." },
+        { "q": "How long do results last?", "a": "Typically one to three years, depending on coffee, tea and tobacco use." }
+      ]
+    },
+    {
+      "slug": "kids-dentistry", "title": "Children's Dentistry", "icon": "heart", "image": "/img/dental-kids.jpg",
+      "imageAlt": "Child giving a thumbs up in the dental chair",
+      "short": "Friendly first visits and a patient team that makes kids proud of their smiles.",
+      "description": [
+        "Great dental habits start young. We introduce children to the dentist slowly, with a tour, a ride in the chair and plenty of high fives.",
+        "We offer sealants and fluoride to protect growing teeth, and we coach parents on brushing and snacks that actually help."
+      ],
+      "benefits": ["Gentle first visits from age one", "Sealants and fluoride", "Parents can stay beside the chair", "Sticker box and prizes"],
+      "process": [
+        { "title": "Meet the team", "text": "A short, no-pressure visit to see the office." },
+        { "title": "Count and clean", "text": "A gentle cleaning and a look at how teeth are growing." },
+        { "title": "Home plan", "text": "Simple habits for parents and kids." }
+      ],
+      "priceNote": "Children's exam and cleaning $99 without insurance.",
+      "faqs": [
+        { "q": "When should my child first see a dentist?", "a": "By their first birthday, or within six months of their first tooth." },
+        { "q": "My child is nervous. What can I do?", "a": "Tell us ahead of time. We slow down, explain each step and let them hold the mirror." }
+      ]
+    },
+    {
+      "slug": "dental-implants", "title": "Dental Implants", "icon": "shield", "image": "/img/dental-implants.jpg",
+      "imageAlt": "Dentist reviewing an x-ray with a patient",
+      "short": "Permanent replacements for missing teeth that look, feel and work like your own.",
+      "description": [
+        "Dental implants are the closest thing to a natural tooth. A titanium post anchors a custom crown, so you can eat, speak and smile without worrying about slipping.",
+        "We plan every implant with 3D imaging, and walk you through timelines, costs and financing before you decide."
+      ],
+      "benefits": ["3D imaging and guided placement", "Natural-looking crowns", "Financing from $99 per month", "Lifetime-care follow ups"],
+      "process": [
+        { "title": "Consultation", "text": "3D scan and a clear plan with pricing." },
+        { "title": "Placement", "text": "Comfortable, planned surgery with sedation options." },
+        { "title": "Healing", "text": "A few months for the implant to fuse with the bone." },
+        { "title": "Crown", "text": "Your custom crown is attached and fine-tuned." }
+      ],
+      "priceNote": "Free implant consultation. Financing available.",
+      "faqs": [
+        { "q": "Am I a candidate for an implant?", "a": "Most healthy adults are. A scan shows whether you have enough bone, and bone grafting can help if not." },
+        { "q": "Does the procedure hurt?", "a": "Most patients report less discomfort than they expected. We use local anesthesia and offer sedation." }
+      ]
+    }
+  ],
+  "areas": [
+    { "slug": "round-rock-tx", "name": "Round Rock, TX", "blurb": "Our home base: a family dentist for Round Rock, minutes from the Dell Diamond.", "detail": "We are located in the Heritage Center, with free parking and easy access from I-35.", "zips": ["78664", "78665"] },
+    { "slug": "cedar-park-tx", "name": "Cedar Park, TX", "blurb": "Cedar Park families choose Brightside for gentle, convenient dental care.", "detail": "A short drive up 183A, with early appointments for parents on the school run.", "zips": ["78613"] },
+    { "slug": "pflugerville-tx", "name": "Pflugerville, TX", "blurb": "Dental care for Pflugerville kids and adults, with Saturday visits by request.", "detail": "We see many Pflugerville families and offer flexible scheduling around work and school.", "zips": ["78660"] },
+    { "slug": "georgetown-tx", "name": "Georgetown, TX", "blurb": "Georgetown patients drive a little and save a lot with transparent pricing.", "detail": "Retirees and young families from Georgetown both find us a quick trip down I-35.", "zips": ["78626", "78628"] }
+  ],
+  "faqs": [
+    { "q": "Are you accepting new patients?", "a": "Yes. We usually have new patient appointments available the same week." },
+    { "q": "Which insurance plans do you accept?", "a": "We accept most major PPO plans, and we file claims for you. No insurance? Ask about our in-house membership plan." },
+    { "q": "What should I expect at my first visit?", "a": "A cleaning, exam and x-rays in about an hour. You will leave with a clear plan and a written estimate." },
+    { "q": "Do you treat dental anxiety?", "a": "Yes. We go at your pace, explain each step and offer sedation options for anxious patients." },
+    { "q": "Do you offer emergency appointments?", "a": "Yes. Call us first thing in the morning and we will fit in toothaches, chips and broken fillings the same day." },
+    { "q": "Do you offer payment plans?", "a": "Yes. We offer monthly financing and an in-house membership plan with no waiting period." }
+  ],
+  "testimonials": [
+    { "quote": "I have avoided dentists for years. Dr. Patel and the team made me feel completely at ease. I am booking my kids next.", "name": "Alicia T.", "detail": "Round Rock", "rating": 5 },
+    { "quote": "My six-year-old asks when he gets to go back. That says everything.", "name": "Marcus L.", "detail": "Cedar Park", "rating": 5 },
+    { "quote": "Clear pricing up front and no pressure. My implant looks and feels completely natural.", "name": "Helen W.", "detail": "Georgetown", "rating": 5 }
+  ],
+  "about": {
+    "headline": "Dentistry that treats you like a neighbor.",
+    "story": [
+      "Brightside opened in 2011 with a simple goal: make dental care calm, clear and affordable for families.",
+      "We use modern technology, but the thing patients mention most is the people. Our team has been together for years, and you will see familiar faces every visit."
+    ],
+    "image": "/img/dental-about.jpg",
+    "imageAlt": "Dentist and hygienist smiling in the clinic",
+    "values": [
+      { "title": "Gentle by default", "text": "We go at your pace and never rush a procedure." },
+      { "title": "Clear pricing", "text": "A written estimate before treatment, always." },
+      { "title": "Whole-family care", "text": "From a child's first tooth to a grandparent's implant." }
+    ]
+  },
+  "team": [
+    { "name": "Dr. Anita Patel", "role": "Lead dentist", "bio": "Twelve years of family and cosmetic dentistry, with a focus on anxious patients." },
+    { "name": "Dr. Chris Ortega", "role": "Associate dentist", "bio": "Implant and restorative specialist who loves a good before and after." },
+    { "name": "Jamie Brooks", "role": "Dental hygienist", "bio": "The reason first-time patients become regulars." }
+  ],
+  "cta": { "headline": "Ready for a healthier smile?", "sub": "Request an appointment and our front desk will confirm a time within one business day.", "label": "Request an appointment" },
+  "form": {
+    "serviceLabel": "What would you like to book?",
+    "messagePlaceholder": "Preferred days and times, insurance provider, or anything we should know.",
+    "consent": "I agree to be contacted by Brightside Family Dental about my appointment request. I understand not to share sensitive health details in this form.",
+    "submit": "Request an appointment",
+    "thankYouHeading": "Thanks, your request is in.",
+    "thankYouText": "Our front desk will contact you within one business day to confirm a time. If it is a dental emergency, please call us now."
+  },
+  "seo": { "titleSuffix": "Brightside Family Dental | Round Rock, TX", "description": "Brightside Family Dental offers gentle cleanings, whitening, children's dentistry and implants in Round Rock, Texas. New patients welcome.", "priceRange": "$$" }
+}

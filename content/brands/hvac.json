@@ -1,0 +1,170 @@
+{
+  "slug": "hvac",
+  "name": "Summit Ridge Heating & Air",
+  "logoText": "Summit Ridge",
+  "logoSub": "Heating & Air",
+  "tagline": "Heating and cooling repair, installs and tune-ups across Central Ohio.",
+  "industry": "HVAC contractor",
+  "schemaType": "HVACBusiness",
+  "theme": { "brand": "#0A4C8C", "brandDark": "#07335F", "accent": "#FF7A1A", "accentInk": "#1A1206", "ink": "#0F1B2D", "tint": "#EEF5FB", "headingFont": "jakarta" },
+  "phone": "(614) 555-0142",
+  "email": "service@summitridge-hvac.example",
+  "licenseLine": "Licensed, bonded and insured. Ohio HVAC license sample #HV-000000.",
+  "address": { "street": "1280 Quarry Road", "city": "Columbus", "region": "OH", "postal": "43215", "lat": 39.9612, "lng": -82.9988 },
+  "hours": [
+    { "days": "Mon to Fri", "hours": "7:00 am to 6:00 pm" },
+    { "days": "Saturday", "hours": "8:00 am to 2:00 pm" },
+    { "days": "Emergency calls", "hours": "24 hours, 7 days" }
+  ],
+  "openingHours": [
+    { "days": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "18:00" },
+    { "days": ["Saturday"], "opens": "08:00", "closes": "14:00" }
+  ],
+  "hero": {
+    "eyebrow": "Family owned since 2004",
+    "headline": "Comfort back on, same day.",
+    "sub": "Honest pricing, tidy technicians and a written quote before any work starts. Call us or request a visit in under a minute.",
+    "image": "/img/hvac-hero.jpg",
+    "imageAlt": "Smiling Summit Ridge technician kneeling next to a home air conditioner",
+    "badges": ["Same-day repair", "Upfront pricing", "1-year labor warranty"]
+  },
+  "stats": [
+    { "value": "20+", "label": "years serving Central Ohio" },
+    { "value": "9,400", "label": "homes serviced" },
+    { "value": "4.9", "label": "average rating from 640 reviews" },
+    { "value": "60 min", "label": "typical emergency arrival" }
+  ],
+  "services": [
+    {
+      "slug": "ac-repair", "title": "Air Conditioning Repair", "icon": "snowflake", "image": "/img/hvac-ac-repair.jpg",
+      "imageAlt": "Technician servicing an outdoor air conditioner condenser",
+      "short": "Warm air, strange noises or a unit that will not start. We diagnose it and fix it, usually on the first visit.",
+      "description": [
+        "When your air conditioner quits on the hottest day of the year, you need a technician who shows up, finds the real problem and tells you what it costs before touching a tool.",
+        "Our trucks carry the parts behind most repairs: capacitors, contactors, fan motors and refrigerant. That is why most AC repairs are finished in a single visit."
+      ],
+      "benefits": ["Written quote before work begins", "Most repairs finished in one visit", "Parts and labor backed for 12 months", "All makes and models"],
+      "process": [
+        { "title": "Call or request a visit", "text": "Tell us what you are seeing. We book the earliest window, often today." },
+        { "title": "Diagnose", "text": "A full system check, then a plain-English explanation of what failed." },
+        { "title": "Approve the price", "text": "You see the quote first. No pressure and no surprise add-ons." },
+        { "title": "Fix and test", "text": "We repair it, test the system and clean up before we leave." }
+      ],
+      "priceNote": "Diagnostic visit from $89, credited toward any repair.",
+      "faqs": [
+        { "q": "Why is my AC blowing warm air?", "a": "The most common causes are low refrigerant, a failed capacitor, a dirty coil or a tripped breaker. A technician can confirm which one in a short visit." },
+        { "q": "Do you repair every brand?", "a": "Yes. We service all major brands, including Carrier, Trane, Lennox, Goodman and Rheem." }
+      ]
+    },
+    {
+      "slug": "furnace-repair", "title": "Furnace Repair", "icon": "flame", "image": "/img/hvac-furnace.jpg",
+      "imageAlt": "Technician inspecting a gas furnace in a basement",
+      "short": "No heat in winter is an emergency. We respond fast, fix it right and keep your family warm.",
+      "description": [
+        "A furnace that will not ignite, short cycles or blows cold air is more than an inconvenience in a Midwest winter. We treat no-heat calls as priority.",
+        "Every furnace repair includes a safety check of the heat exchanger and carbon monoxide readings, so you know the system is safe as well as working."
+      ],
+      "benefits": ["Priority no-heat response", "Carbon monoxide safety check included", "Gas and electric furnaces", "Honest repair or replace advice"],
+      "process": [
+        { "title": "Emergency line", "text": "Call any hour. A live dispatcher sends the nearest technician." },
+        { "title": "Safety first", "text": "We check gas, venting and carbon monoxide before anything else." },
+        { "title": "Repair", "text": "Most failures are fixed from the truck inventory." }
+      ],
+      "priceNote": "After-hours diagnostic from $129, credited toward repair.",
+      "faqs": [
+        { "q": "Should I repair or replace an old furnace?", "a": "As a rule of thumb, if the furnace is over 15 years old and the repair is more than a third of replacement cost, replacing usually saves money. We give you both numbers." },
+        { "q": "How fast can you get here in winter?", "a": "Emergency calls typically get a technician on site within about an hour." }
+      ]
+    },
+    {
+      "slug": "installation", "title": "Heating and Cooling Installation", "icon": "home", "image": "/img/hvac-install.jpg",
+      "imageAlt": "New high efficiency heat pump installed beside a brick home",
+      "short": "A right-sized, high efficiency system installed cleanly, with financing and rebates handled for you.",
+      "description": [
+        "A new system is a ten to fifteen year decision. We size it with a proper load calculation instead of guessing, so you are not paying for capacity you do not need.",
+        "We handle permits, utility rebates and the haul-away of your old equipment, and every install is inspected before we call it done."
+      ],
+      "benefits": ["Load calculation, not a guess", "Rebate and financing paperwork handled", "Old equipment hauled away", "10-year parts warranty"],
+      "process": [
+        { "title": "Free in-home estimate", "text": "We measure, inspect your ducts and review options with you." },
+        { "title": "Choose your system", "text": "Good, better and best options with clear pricing for each." },
+        { "title": "Install day", "text": "Most installs take one day. We protect floors and clean up." },
+        { "title": "Final walkthrough", "text": "We show you the system, the thermostat and your warranty." }
+      ],
+      "priceNote": "Free estimates. Financing from 0% APR for qualified buyers.",
+      "faqs": [
+        { "q": "How long does an installation take?", "a": "A standard replacement takes one day. Systems that need new ductwork can take two." },
+        { "q": "Are there rebates available?", "a": "Utility and federal efficiency incentives often apply to heat pumps and high efficiency units. We check what you qualify for and file the paperwork." }
+      ]
+    },
+    {
+      "slug": "maintenance", "title": "Tune-ups and Duct Care", "icon": "wrench", "image": "/img/hvac-duct.jpg",
+      "imageAlt": "Technician checking insulated ductwork in an attic",
+      "short": "Twice-a-year maintenance that prevents breakdowns, lowers bills and keeps your warranty valid.",
+      "description": [
+        "Most emergency calls trace back to skipped maintenance. A tune-up catches worn parts before they fail and keeps your system running at its rated efficiency.",
+        "Our Comfort Club members get two visits a year, priority scheduling and a discount on any repair."
+      ],
+      "benefits": ["Spring and fall tune-ups", "Duct inspection and sealing", "Priority scheduling for members", "Keeps manufacturer warranty valid"],
+      "process": [
+        { "title": "Pick a plan", "text": "Single visit or annual Comfort Club membership." },
+        { "title": "Tune-up", "text": "A 21-point inspection, cleaning and performance test." },
+        { "title": "Report", "text": "You get a short written report with anything worth watching." }
+      ],
+      "priceNote": "Comfort Club from $14 per month.",
+      "faqs": [
+        { "q": "How often should I service my system?", "a": "Twice a year: cooling in spring and heating in fall." },
+        { "q": "Does maintenance really lower bills?", "a": "A clean, correctly charged system uses less energy. Most customers notice it in the first season." }
+      ]
+    }
+  ],
+  "areas": [
+    { "slug": "dublin-oh", "name": "Dublin, OH", "blurb": "Fast HVAC repair and installation for Dublin homes, from Muirfield to Historic Dublin.", "detail": "Many Dublin homes built in the 1990s have original systems now reaching end of life. We replace them with right-sized equipment and handle city permits.", "zips": ["43016", "43017"] },
+    { "slug": "westerville-oh", "name": "Westerville, OH", "blurb": "Same-day heating and cooling service in Westerville and Uptown.", "detail": "Westerville's mix of older bungalows and newer builds means very different ductwork. Our techs know both.", "zips": ["43081", "43082"] },
+    { "slug": "hilliard-oh", "name": "Hilliard, OH", "blurb": "Trusted HVAC technicians serving Hilliard neighborhoods.", "detail": "We service Hilliard homes daily and stock our trucks for the equipment common in the area.", "zips": ["43026"] },
+    { "slug": "grove-city-oh", "name": "Grove City, OH", "blurb": "Repairs, installs and tune-ups in Grove City and Urbancrest.", "detail": "From Town Center to the newer subdivisions, we keep Grove City comfortable all year.", "zips": ["43123"] },
+    { "slug": "powell-oh", "name": "Powell, OH", "blurb": "Premium heating and cooling for Powell and Liberty Township.", "detail": "Larger homes often need zoned systems. We design and install them with a proper load calculation.", "zips": ["43065"] }
+  ],
+  "faqs": [
+    { "q": "Do you charge for estimates?", "a": "Replacement estimates are free. Repair diagnostics start at $89 and are credited toward the repair if you go ahead." },
+    { "q": "Do you offer emergency service?", "a": "Yes. Emergency heating and cooling calls are answered 24 hours a day, every day of the year." },
+    { "q": "Are your technicians licensed and insured?", "a": "Yes. Every technician is background checked, factory trained and covered by our license, bond and insurance." },
+    { "q": "What areas do you serve?", "a": "Columbus and the surrounding suburbs, including Dublin, Westerville, Hilliard, Grove City and Powell." },
+    { "q": "Do you offer financing?", "a": "Yes. Qualified buyers can finance new systems from 0% APR. We explain the options at your estimate." },
+    { "q": "How do I know I am not being overcharged?", "a": "You get a written quote before any work begins, and we never start work you have not approved." }
+  ],
+  "testimonials": [
+    { "quote": "Our AC died on a Saturday in July. They were at the door in 50 minutes and it was fixed before dinner.", "name": "Karen M.", "detail": "Dublin", "rating": 5 },
+    { "quote": "Three quotes for a new furnace and theirs was the only one that explained why. Clean install, fair price.", "name": "Dave R.", "detail": "Westerville", "rating": 5 },
+    { "quote": "The Comfort Club is worth it. Haven't had a breakdown in four years and our bill dropped.", "name": "Priya S.", "detail": "Hilliard", "rating": 5 }
+  ],
+  "about": {
+    "headline": "Local technicians who treat your home like theirs.",
+    "story": [
+      "Summit Ridge started in 2004 with one van and a simple rule: explain the problem, quote the price, then do the work.",
+      "Twenty years later we are a team of 28 technicians and installers, still family owned, still answering the phone ourselves. Most of our work comes from neighbors who recommended us."
+    ],
+    "image": "/img/hvac-about.jpg",
+    "imageAlt": "Two Summit Ridge technicians standing in front of a company van",
+    "values": [
+      { "title": "Upfront pricing", "text": "A written quote before work starts. The price we say is the price you pay." },
+      { "title": "Respect for your home", "text": "Shoe covers, drop cloths and a clean workspace when we leave." },
+      { "title": "Trained, not rushed", "text": "Factory-trained technicians who take the time to find the real cause." }
+    ]
+  },
+  "team": [
+    { "name": "Tom Hargrove", "role": "Owner and master technician", "bio": "Started Summit Ridge in 2004 and still rides along on the hardest jobs." },
+    { "name": "Maria Delgado", "role": "Operations manager", "bio": "Runs dispatch so the right technician reaches you quickly." },
+    { "name": "Jason Kim", "role": "Lead installer", "bio": "Fifteen years installing systems that pass inspection the first time." }
+  ],
+  "cta": { "headline": "Ready for a comfortable home?", "sub": "Tell us what is going on. A real person calls back within 15 minutes during business hours.", "label": "Request a visit" },
+  "form": {
+    "serviceLabel": "What do you need help with?",
+    "messagePlaceholder": "Tell us what the system is doing, or when you would like us to visit.",
+    "consent": "I agree to be contacted by Summit Ridge Heating & Air about my request by phone, text or email.",
+    "submit": "Request a visit",
+    "thankYouHeading": "Thanks, we have your request.",
+    "thankYouText": "A Summit Ridge coordinator will call you within 15 minutes during business hours. For an emergency, call us now."
+  },
+  "seo": { "titleSuffix": "Summit Ridge Heating & Air | Columbus, OH", "description": "Summit Ridge Heating & Air provides same-day AC repair, furnace repair, installation and tune-ups across Columbus, Ohio and nearby suburbs.", "priceRange": "$$" }
+}

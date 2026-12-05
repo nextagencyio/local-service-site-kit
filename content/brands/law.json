@@ -1,0 +1,168 @@
+{
+  "slug": "law",
+  "name": "Hartwell & Reyes Injury Law",
+  "logoText": "Hartwell & Reyes",
+  "logoSub": "Injury Law",
+  "tagline": "Atlanta personal injury attorneys who fight for what you are owed.",
+  "industry": "Law firm",
+  "schemaType": "LegalService",
+  "theme": { "brand": "#1B2A41", "brandDark": "#111B2C", "accent": "#C9993F", "accentInk": "#1B1305", "ink": "#16202E", "tint": "#F6F2EA", "headingFont": "fraunces" },
+  "phone": "(404) 555-0163",
+  "email": "intake@hartwellreyes.example",
+  "licenseLine": "Attorney advertising. Prior results do not guarantee a similar outcome. Sample firm for demonstration.",
+  "address": { "street": "55 Peachtree Center Ave NE, Suite 1400", "city": "Atlanta", "region": "GA", "postal": "30303", "lat": 33.7596, "lng": -84.3871 },
+  "hours": [
+    { "days": "Mon to Fri", "hours": "8:30 am to 6:00 pm" },
+    { "days": "Evenings and weekends", "hours": "By appointment" },
+    { "days": "New injury intake line", "hours": "24 hours, 7 days" }
+  ],
+  "openingHours": [
+    { "days": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "18:00" }
+  ],
+  "hero": {
+    "eyebrow": "Free consultation. No fee unless we win.",
+    "headline": "You focus on healing. We handle the fight.",
+    "sub": "After a serious injury, insurance companies move fast. Our attorneys move faster, building your case from day one and keeping you informed at every step.",
+    "image": "/img/law-hero.jpg",
+    "imageAlt": "Walnut conference table and bookshelves in the Hartwell & Reyes office",
+    "badges": ["Contingency fees", "Free case review", "Se habla espanol"]
+  },
+  "stats": [
+    { "value": "$48M+", "label": "recovered for clients (sample figure)" },
+    { "value": "1,900", "label": "families represented" },
+    { "value": "4.9", "label": "average rating from 310 reviews" },
+    { "value": "24 hr", "label": "response to every new inquiry" }
+  ],
+  "services": [
+    {
+      "slug": "personal-injury", "title": "Personal Injury", "icon": "scale", "image": "/img/law-injury.jpg",
+      "imageAlt": "Attorney consulting with an injured client",
+      "short": "Serious injuries caused by someone else's negligence. We handle the claim so you can recover.",
+      "description": [
+        "A serious injury changes everything: medical bills, missed work and uncertainty about the future. The at-fault party's insurer has a team working to pay you as little as possible.",
+        "We put an experienced team on your side. We gather the evidence, work with your doctors and negotiate firmly, and we are ready to go to trial if the offer is not fair."
+      ],
+      "benefits": ["No fee unless we recover money", "Direct line to your attorney", "Medical bills and liens managed", "Trial-ready, not settlement-hungry"],
+      "process": [
+        { "title": "Free case review", "text": "Tell us what happened. We explain your options with no obligation." },
+        { "title": "Investigate", "text": "We collect evidence, records and witness statements." },
+        { "title": "Negotiate", "text": "We build the demand and push the insurer for a fair number." },
+        { "title": "Resolve", "text": "Settlement or trial, always with your approval." }
+      ],
+      "priceNote": "Contingency fee: you pay nothing unless we recover compensation.",
+      "faqs": [
+        { "q": "How much does it cost to hire you?", "a": "Nothing up front. We work on contingency, which means our fee comes from the recovery, and only if we win." },
+        { "q": "How long do I have to file a claim?", "a": "Georgia generally allows two years for personal injury claims, but exceptions apply. Call us as soon as you can." }
+      ]
+    },
+    {
+      "slug": "car-accidents", "title": "Car Accidents", "icon": "car", "image": "/img/law-auto.jpg",
+      "imageAlt": "Attorney reviewing a car accident claim file",
+      "short": "Collisions on I-85, I-75 and city streets. We deal with the adjusters while you get treatment.",
+      "description": [
+        "After a crash you may be dealing with injuries, a damaged car and calls from an adjuster who sounds friendly. Their goal is a quick, low settlement.",
+        "We handle all communication, preserve the evidence and value your claim fully, including future treatment and lost income."
+      ],
+      "benefits": ["Adjuster calls handled by us", "Accident reconstruction when needed", "Uninsured motorist claims", "Rideshare and trucking crashes"],
+      "process": [
+        { "title": "Call after the crash", "text": "Get medical care first, then call. We take it from there." },
+        { "title": "Protect the evidence", "text": "Photos, reports and vehicle data are secured quickly." },
+        { "title": "Treat and track", "text": "You focus on recovery while we document every cost." },
+        { "title": "Demand and settle", "text": "We present the full picture and negotiate." }
+      ],
+      "priceNote": "No fee unless we win your case.",
+      "faqs": [
+        { "q": "Should I talk to the other driver's insurance?", "a": "Be polite but do not give a recorded statement or sign anything before speaking with an attorney." },
+        { "q": "What if the other driver was uninsured?", "a": "You may still recover through your own uninsured motorist coverage. We review your policy for you." }
+      ]
+    },
+    {
+      "slug": "workplace-injuries", "title": "Workplace Injuries", "icon": "hardhat", "image": "/img/law-workplace.jpg",
+      "imageAlt": "Construction worker speaking with an attorney",
+      "short": "Hurt on the job? Workers' compensation and third-party claims, handled by people who know the system.",
+      "description": [
+        "Georgia's workers' compensation system has strict deadlines and a lot of paperwork. A missed form can mean a denied claim.",
+        "We make sure your benefits are approved and, when a third party shares the blame, we pursue that claim too."
+      ],
+      "benefits": ["Denied claims appealed", "Third-party claim review", "Medical care and wage benefits", "Construction and warehouse injuries"],
+      "process": [
+        { "title": "Report the injury", "text": "We help you meet the notice deadline." },
+        { "title": "Secure benefits", "text": "We file or appeal for medical and wage benefits." },
+        { "title": "Look for more", "text": "We check for third parties who may be liable." }
+      ],
+      "priceNote": "Contingency fee, set by Georgia rules.",
+      "faqs": [
+        { "q": "My employer says it was my fault. Does that matter?", "a": "In most workers' compensation cases, fault does not decide eligibility. Do not accept that explanation without speaking to us." },
+        { "q": "Can I be fired for filing a claim?", "a": "Retaliation for filing a claim can be unlawful. Tell us about any threats or changes." }
+      ]
+    },
+    {
+      "slug": "wrongful-death", "title": "Wrongful Death", "icon": "heart", "image": "/img/law-family.jpg",
+      "imageAlt": "Family walking together in a park",
+      "short": "Compassionate representation for families who have lost someone because of another's negligence.",
+      "description": [
+        "Nothing replaces a loved one. A wrongful death claim cannot do that, but it can secure your family's financial future and hold the responsible party accountable.",
+        "We handle this work with care, and we take the legal burden off your family so you can grieve."
+      ],
+      "benefits": ["Sensitive, patient handling", "Funeral and medical costs recovered", "Lost income and support claims", "Free, private consultation"],
+      "process": [
+        { "title": "A quiet conversation", "text": "We listen first. There is no rush and no obligation." },
+        { "title": "Investigation", "text": "We determine what happened and who is responsible." },
+        { "title": "Claim and resolution", "text": "We pursue full compensation on your family's behalf." }
+      ],
+      "priceNote": "No fee unless we recover compensation.",
+      "faqs": [
+        { "q": "Who can file a wrongful death claim in Georgia?", "a": "Generally a surviving spouse, children or parents, or the estate's representative. We explain who qualifies." },
+        { "q": "Is there a deadline?", "a": "Usually two years from the date of death, with some exceptions." }
+      ]
+    }
+  ],
+  "areas": [
+    { "slug": "atlanta-ga", "name": "Atlanta, GA", "blurb": "Injury attorneys in downtown Atlanta, steps from the Fulton County courthouse.", "detail": "Our office is in Peachtree Center, near MARTA and public parking. We also meet clients at home or the hospital.", "zips": ["30303", "30308"] },
+    { "slug": "decatur-ga", "name": "Decatur, GA", "blurb": "Representing injured residents of Decatur and DeKalb County.", "detail": "We know DeKalb County courts and the local insurers and medical providers.", "zips": ["30030", "30033"] },
+    { "slug": "marietta-ga", "name": "Marietta, GA", "blurb": "Cobb County personal injury help from an Atlanta firm that shows up.", "detail": "Whether the crash happened on the Perimeter or near the Square, we are a short drive away.", "zips": ["30060", "30064"] },
+    { "slug": "sandy-springs-ga", "name": "Sandy Springs, GA", "blurb": "Experienced advocates for Sandy Springs and north Fulton families.", "detail": "We handle claims from GA-400 collisions to workplace injuries in Perimeter Center.", "zips": ["30328", "30350"] }
+  ],
+  "faqs": [
+    { "q": "How much is a consultation?", "a": "Free. Your first conversation with our team is confidential and carries no obligation." },
+    { "q": "What does contingency mean?", "a": "You pay no attorney fee up front. We are paid a percentage of the recovery, and only if we win." },
+    { "q": "How long will my case take?", "a": "Many cases resolve in 6 to 18 months. Complex cases or trials take longer. We update you regularly." },
+    { "q": "What should I do after an accident?", "a": "Get medical care, document the scene, avoid giving recorded statements and call us before accepting any offer." },
+    { "q": "Will my case go to trial?", "a": "Most cases settle, but we prepare every one as if it were going to trial. That is what drives a fair offer." },
+    { "q": "Do you take cases outside Atlanta?", "a": "Yes. We represent clients across Georgia." }
+  ],
+  "testimonials": [
+    { "quote": "They took over the insurance calls the day I hired them and I never felt left in the dark. The result exceeded what I expected.", "name": "Dennis C.", "detail": "Marietta", "rating": 5 },
+    { "quote": "After my husband's accident, they were patient, kind and relentless. We could not have done it alone.", "name": "Renee B.", "detail": "Decatur", "rating": 5 },
+    { "quote": "Straight answers, fast replies and a fair outcome. I would hire them again without a second thought.", "name": "Luis A.", "detail": "Atlanta", "rating": 5 }
+  ],
+  "about": {
+    "headline": "A small firm that returns your call.",
+    "story": [
+      "Hartwell & Reyes was founded in 2009 by two trial attorneys who were tired of seeing injured people treated like claim numbers.",
+      "We keep our caseload deliberately limited so every client talks to an attorney, not a call center. That approach has built a practice that grows mostly by referral."
+    ],
+    "image": "/img/law-about.jpg",
+    "imageAlt": "Two attorneys talking beside a conference table",
+    "values": [
+      { "title": "Your attorney answers", "text": "Direct access to the lawyer working on your case." },
+      { "title": "Prepared for trial", "text": "Insurers settle fairly when they know we will go to court." },
+      { "title": "Plain English", "text": "No jargon. You always know where your case stands." }
+    ]
+  },
+  "team": [
+    { "name": "Eleanor Hartwell", "role": "Founding partner", "bio": "Trial attorney with over twenty years representing injured Georgians." },
+    { "name": "Marcus Reyes", "role": "Founding partner", "bio": "Former insurance defense lawyer who now fights for the other side." },
+    { "name": "Priya Nair", "role": "Senior associate", "bio": "Leads our workplace injury and wrongful death practice." }
+  ],
+  "cta": { "headline": "Talk to an attorney today.", "sub": "Tell us what happened. We respond within one business day, usually sooner, and the review is free.", "label": "Get a free case review" },
+  "form": {
+    "serviceLabel": "What kind of case is it?",
+    "messagePlaceholder": "A short summary of what happened. Please do not include confidential details here.",
+    "consent": "I agree to be contacted by Hartwell & Reyes about my inquiry. I understand that sending this form does not create an attorney-client relationship.",
+    "submit": "Get a free case review",
+    "thankYouHeading": "Thank you. We received your message.",
+    "thankYouText": "An intake specialist will contact you within one business day. Submitting this form does not create an attorney-client relationship. If it is urgent, call us now."
+  },
+  "seo": { "titleSuffix": "Hartwell & Reyes Injury Law | Atlanta, GA", "description": "Hartwell & Reyes Injury Law represents injured people in Atlanta, Decatur, Marietta and Sandy Springs. Free consultation, no fee unless we win.", "priceRange": "$$$" }
+}
